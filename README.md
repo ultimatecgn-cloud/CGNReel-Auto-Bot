@@ -1,1 +1,2 @@
-# CGNReel Auto Bot FULL - FIXED ALL - logo + lucide-react + Tailwind CDN
+# CGNReel Auto Bot FULL
+http://localhost:5173/
