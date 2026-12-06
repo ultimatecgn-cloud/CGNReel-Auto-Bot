@@ -1,0 +1,1 @@
+# CGNReel Auto Bot FULL - FIXED ALL - logo + lucide-react + Tailwind CDN
